@@ -18,9 +18,9 @@ other methods may be implemented like bluetooth or wifi.
 
 You may create your own branch.
 Up to now there is no restriction in wath can be changed.
-I just ask to not introduce modern programming paradigmas.
-Keep code simple so that anyon can read and understand.
+I just ask to not introduce modern programming paradigms.
+Keep code simple so that anyone can read and understand.
 
-This programmer can be expanded to other PIC microcontrller and also to none Microchip products.
+This programmer can be expanded to other PIC microcontroller and also to none Microchip products.
 
 Create a pull-request if you wish to merge it into main.
