@@ -1,7 +1,18 @@
 Welcome to the StarterKit_Pic_Programmer wiki!
 
+Please refer to the PIC In-Circuit programming document to understand the meaning of the following content.
+
+This project is not intended to be a professional tool.
+There are many programmers on the market and is senseless to create another one.
+Use this as a didactic project to understand how the In-Circuit programming works.
+
 This project is a full In-Circuit PIC10 programmer using the StartKit as cpu for logic signal generation.
 You need the Adapter circuit to connect the StarteKit to the PIC10 cpu (see the KiCad project for schema and PCB).
+This adapter will work in two different ways.
+- the socket can be use to insert the PIC device that needs programming. This is clearly a "non In-Circuit" option.
+- in the socket can be inserted a plug that connect to the target board. This is the In-Circuit option.
+I'm planning to create a 3D printer plug for rapid attach on the target board.
+This plug will get the signals from the socket.
 
 The application to install on the PIC10 is stored in main.c the static variable HEX_file as a string.
 To update the app:
